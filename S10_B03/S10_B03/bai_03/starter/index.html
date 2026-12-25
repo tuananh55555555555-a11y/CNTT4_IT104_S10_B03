@@ -21,7 +21,12 @@
         </ul>
       </nav>
       <div class="shop-tools">
-        <!-- Bước 4: viết biểu mẫu tìm kiếm ở đây, trước nút Giỏ hàng -->
+        <!-- Dùng GET vì từ khóa tìm kiếm không phải dữ liệu nhạy cảm; URL có thể lưu dấu trang hoặc chia sẻ, và GET phù hợp để truy vấn dữ liệu. -->
+        <form class="search-form" action="/tim-kiem" method="get">
+          <label for="tu-khoa">Tìm</label>
+          <input type="text" id="tu-khoa" name="tu_khoa" placeholder="Ô gấp, áo mưa" required>
+          <button type="submit">Tìm</button>
+        </form>
         <a class="cart-link" href="https://example.com/gio-hang">Giỏ hàng (2)</a>
       </div>
     </header>
